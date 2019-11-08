@@ -1,0 +1,58 @@
+# Buttercup Command Page
+Welcome to the list of commands that are added to Buttercup, This wiki page will be updated every time I release a new version on GitHub.
+
+The commands listed below aren't case-sensitive.
+
+## User Information Commands
+The list of normal user commands anyone has access to.
+
+### **Bot Commands**
+* **;BotInfo** - Information about the bot.<br />
+Aliases: - ;buttercup, ;binfo
+* **;BotPing** - Get the gateway connection of the bot.<br />
+Aliases - ;ping, ;latency<br /> 
+### **Guild Commands**<br /> 
+* **;GuildInfo** - Get the information about the guild.<br />
+Aliases - ;ginfo
+* **;GuildMembers** [PageNum] - Get the list of members in the guild.<br />
+Aliases - ;gmembers ;gusers
+* **;GuildRoles** [PageNum] - Get the list of roles in the guild.<br />
+Aliases - ;groles, ;groles
+### **User Commands**<br />
+* **;Avatar** @[User] - Get the avatar of a user.<br />
+Aliases - ;ava, ;pfp
+* **;UserInfo** @[User] - Get the information about a user.<br />
+Aliases - ;uinfo
+
+## Fun Commands
+The list of fun misc commands that users can use.
+* **;8Ball** - A Magic 8Ball to answer your questions.<br />
+Aliases - ;ball, ;EightBall
+* **;GayMeter** - On a scale from 1-100, How gay are you?<br />
+Aliases - ;gay, ;howgay
+
+## Moderation Commands
+A list of user management/moderation commands.
+
+* **;Purge** [Amount] - Purge up to 100 Messages from a channel.<br />
+Aliases - ;clear
+* **;Kick** @[User] - Kick a member from a the discord server.<br />
+Aliases - None
+* **;Ban** @[User] - Ban a member from a discord server.<br />
+Aliases - ;Expel
+
+## Admin Commands
+A list of admin only commands.
+
+### **Bot Commands**
+* **;PermList** - Lists all the permissions the bot has.<br />
+Aliases - ;Perms, ;Permissions
+* **;Say** [Message] - Make buttercup say something.<br />
+Aliases - None
+### **Channel Commands**
+* **;ChCreate** [name] - Create a channel.<br />
+Aliases - ;Create
+* **;ChSlowmode** [TimeInSeconds] - Set the channel Slowmode<br />
+Aliases - ;Slow, ;Slowmode
+* **;ChClone** - Clone and reset a channel<br />
+Aliases - ;clone

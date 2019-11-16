@@ -1,7 +1,7 @@
 Libraries
 # Welcome to the list of Libraries the bot uses.
 This bot is coded in Gradle Java using IntelliJ IDEA Community 
-The [build.gradle](https://github.com/Oribuin/Buttercup/blob/master/build.gradle) is listed on the main page of the discord bot if you want to know how I built the project.
+The [build.gradle](https://github.com/Oribuin/Lil-Ori/blob/master/build.gradle) is listed on the main page of the discord bot if you want to know how I built the project.
 
 ## Discord JDA
 I have been using Discord JDA as it is a very simple and easy to use Library for Discord Bots in Java.

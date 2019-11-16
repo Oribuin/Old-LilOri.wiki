@@ -11,6 +11,8 @@ The list of normal user commands anyone has access to.
 Aliases: - ;buttercup, ;binfo
 * **;BotPing** - Get the gateway connection of the bot.<br />
 Aliases - ;ping, ;latency<br /> 
+* **;GitHub** - Gain a link to this repository. <br />
+Aliases - ;code, ;sourcecode, ;source
 ### **Guild Commands**<br /> 
 * **;GuildInfo** - Get the information about the guild.<br />
 Aliases - ;ginfo
@@ -18,6 +20,8 @@ Aliases - ;ginfo
 Aliases - ;gmembers ;gusers
 * **;GuildRoles** [PageNum] - Get the list of roles in the guild.<br />
 Aliases - ;groles, ;groles
+* **;GuildChannels** [PageNum] - Get the list of channels in the guild.<br />
+Aliases - ;gchannels
 ### **User Commands**<br />
 * **;Avatar** @[User] - Get the avatar of a user.<br />
 Aliases - ;ava, ;pfp
@@ -54,5 +58,8 @@ Aliases - None
 Aliases - ;Create
 * **;ChSlowmode** [TimeInSeconds] - Set the channel Slowmode<br />
 Aliases - ;Slow, ;Slowmode
-* **;ChClone** - Clone and reset a channel<br />
+* **;ChClone** #[Channel] - Clone and reset a channel<br />
+Note: This does not clone channel permission overrides or webhooks. This will delete the channel you are cloning.<br />
 Aliases - ;clone
+* **;ChDelete** #[Channel] - Delete a channel.<br />
+Aliases - ;delch, ;delchannel

@@ -1,5 +1,5 @@
-# Buttercup Command Page
-Welcome to the list of commands that are added to Buttercup, This wiki page will be updated every time I release a new version on GitHub.
+# Lil' Ori Command Page
+Welcome to the list of commands that are added to Lil' Ori, This wiki page will be updated every time I release a new version on GitHub.
 
 The commands listed below aren't case-sensitive.
 
@@ -8,7 +8,7 @@ The list of normal user commands anyone has access to.
 
 ### **Bot Commands**
 * **;BotInfo** - Information about the bot.<br />
-Aliases: - ;buttercup, ;binfo
+Aliases: - ;lilori, ;binfo
 * **;BotPing** - Get the gateway connection of the bot.<br />
 Aliases - ;ping, ;latency<br /> 
 * **;GitHub** - Gain a link to this repository. <br />
@@ -51,7 +51,7 @@ A list of admin only commands.
 ### **Bot Commands**
 * **;PermList** - Lists all the permissions the bot has.<br />
 Aliases - ;Perms, ;Permissions
-* **;Say** [Message] - Make buttercup say something.<br />
+* **;Say** [Message] - Make Lil' Ori say something.<br />
 Aliases - None
 ### **Channel Commands**
 * **;ChCreate** [name] - Create a channel.<br />

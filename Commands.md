@@ -15,7 +15,8 @@ Aliases - ;ping, ;latency<br />
 Aliases - ;code, ;sourcecode, ;source
 * **;InviteLink** - Gain the invite link for Lil' Ori. <br />
 Aliases - ;invite, ;addbot
-* **;InviteLink** [Suggestion] - Suggest new features to Lil' Ori <
+* **;Suggest** [Suggestion] - Suggest new features to Lil' Ori <br />
+Aliases - None
 ### **Guild Commands**<br /> 
 * **;GuildInfo** - Get the information about the guild.<br />
 Aliases - ;ginfo
@@ -49,7 +50,7 @@ Aliases - None
 Aliases - ;Expel
 
 ## Admin Commands
-A list of admin only commands.
+A list of admin-only commands.
 
 ### **Bot Commands**
 * **;PermList** - Lists all the permissions the bot has.<br />

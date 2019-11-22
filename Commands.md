@@ -13,6 +13,9 @@ Aliases: - ;lilori, ;binfo
 Aliases - ;ping, ;latency<br /> 
 * **;GitHub** - Gain a link to this repository. <br />
 Aliases - ;code, ;sourcecode, ;source
+* **;InviteLink** - Gain the invite link for Lil' Ori. <br />
+Aliases - ;invite, ;addbot
+* **;InviteLink** [Suggestion] - Suggest new features to Lil' Ori <
 ### **Guild Commands**<br /> 
 * **;GuildInfo** - Get the information about the guild.<br />
 Aliases - ;ginfo

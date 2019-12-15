@@ -17,6 +17,7 @@ Aliases - ;code, ;sourcecode, ;source
 Aliases - ;invite, ;addbot
 * **;Suggest** [Suggestion] - Suggest new features to Lil' Ori <br />
 Aliases - None
+
 ### **Guild Commands**<br /> 
 * **;GuildInfo** - Get the information about the guild.<br />
 Aliases - ;ginfo
@@ -26,6 +27,9 @@ Aliases - ;gmembers ;gusers
 Aliases - ;groles, ;groles
 * **;GuildChannels** [PageNum] - Get the list of channels in the guild.<br />
 Aliases - ;gchannels
+* **;RoleInfo** [RoleName] - Get the info about a role in the guild.<br />
+Aliases - ;rinfo
+
 ### **User Commands**<br />
 * **;Avatar** @[User] - Get the avatar of a user.<br />
 Aliases - ;ava, ;pfp
@@ -38,15 +42,17 @@ The list of fun misc commands that users can use.
 Aliases - ;ball, ;EightBall
 * **;GayMeter** - On a scale from 1-100, How gay are you?<br />
 Aliases - ;gay, ;howgay
+* **;Cookie** @[User] - Give a user a christmas cookie. <br />
+Aliases - ;cook
 
 ## Moderation Commands
 A list of user management/moderation commands.
 
-* **;Purge** [Amount] - Purge up to 100 Messages from a channel.<br />
+* **;Purge** [msgs/channel] [amount/#channel] - Purge up to 100 Messages from a channel.<br />
 Aliases - ;clear
-* **;Kick** @[User] - Kick a member from a the discord server.<br />
+* **;Kick** @[User] [Reason] - Kick a member from a the discord server.<br />
 Aliases - None
-* **;Ban** @[User] - Ban a member from a discord server.<br />
+* **;Ban** @[User] [Reason] - Ban a member from a discord server.<br />
 Aliases - ;Expel
 
 ## Admin Commands
@@ -62,8 +68,5 @@ Aliases - None
 Aliases - ;Create
 * **;ChSlowmode** [TimeInSeconds] - Set the channel Slowmode<br />
 Aliases - ;Slow, ;Slowmode
-* **;ChClone** #[Channel] - Clone and reset a channel<br />
-Note: This does not clone channel permission overrides or webhooks. This will delete the channel you are cloning.<br />
-Aliases - ;clone
 * **;ChDelete** #[Channel] - Delete a channel.<br />
 Aliases - ;delch, ;delchannel
